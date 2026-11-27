@@ -437,8 +437,8 @@ declare module 'vitest' {
         callout: {
           type: 'tip',
           body: `Playwright doesn't need this: <code>expect.extend</code> and <code>test.extend</code> return typed versions
-            directly. See <a href="../selenium-to-playwright/#/custom-assertions">Custom Assertions</a> and
-            <a href="../selenium-to-playwright/#/fixtures">Fixtures</a> in the Playwright guide.`,
+            directly. See <a href="https://srinivasaimandi.github.io/selenium-to-playwright/#/custom-assertions">Custom Assertions</a> and
+            <a href="https://srinivasaimandi.github.io/selenium-to-playwright/#/fixtures">Fixtures</a> in the Playwright guide.`,
         },
       },
     ],

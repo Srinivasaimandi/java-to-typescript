@@ -3,7 +3,9 @@
 A side-by-side guide that teaches Java developers TypeScript.
 Every topic shows Java on the left and TypeScript on the right; equivalent lines share a row.
 
-It uses the same engine as the Selenium → Playwright guide (`../selenium-to-playwright/`), with its own
+Live: https://srinivasaimandi.github.io/java-to-typescript/
+
+It uses the same engine as the [Selenium → Playwright guide](https://github.com/Srinivasaimandi/selenium-to-playwright), with its own
 labels, colours and storage keys (`j2t-theme`, `j2t-check:*`), so the two guides don't overwrite each other's settings.
 
 ## Run it

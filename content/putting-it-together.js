@@ -218,7 +218,7 @@ describe('Inventory', () => {
     keywords: 'playwright test e2e page object locator fixture test.extend expect await selenium automation sdet qa',
     intro: `Playwright has a Java API too, so if you already know it, this page maps Playwright for Java onto Playwright for
       TypeScript, which is where most of its features and documentation appear first. For moving from Selenium, see the
-      <a href="../selenium-to-playwright/">Selenium → Playwright guide</a>.`,
+      <a href="https://srinivasaimandi.github.io/selenium-to-playwright/">Selenium → Playwright guide</a>.`,
     sections: [
       {
         id: 'first-test',
@@ -327,9 +327,9 @@ void showsDashboard() {
         },
         callout: {
           type: 'tip',
-          body: `More in the Playwright guide: <a href="../selenium-to-playwright/#/fixtures">Fixtures</a>,
-            <a href="../selenium-to-playwright/#/page-objects">Page Object Model</a> and
-            <a href="../selenium-to-playwright/#/data-driven">Data-driven Tests</a>.`,
+          body: `More in the Playwright guide: <a href="https://srinivasaimandi.github.io/selenium-to-playwright/#/fixtures">Fixtures</a>,
+            <a href="https://srinivasaimandi.github.io/selenium-to-playwright/#/page-objects">Page Object Model</a> and
+            <a href="https://srinivasaimandi.github.io/selenium-to-playwright/#/data-driven">Data-driven Tests</a>.`,
         },
       },
       {
