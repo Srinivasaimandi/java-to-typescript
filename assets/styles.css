@@ -367,6 +367,26 @@ section { scroll-margin-top: calc(var(--topbar-h) + 16px); }
 .tk-fn { color: var(--tk-fn); }
 .tk-ann { color: var(--tk-ann); }
 
+/* ============ Exercise solutions ============ */
+details.solution { margin: 14px 0; }
+details.solution > summary {
+  display: inline-block;
+  cursor: pointer;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  color: var(--pw);
+  font-weight: 600;
+  font-size: 14px;
+  list-style: none;
+}
+details.solution > summary::-webkit-details-marker { display: none; }
+details.solution > summary::before { content: '▸ '; }
+details.solution[open] > summary::before { content: '▾ '; }
+details.solution > summary:hover { background: var(--code-hover); }
+details.solution[open] > summary { margin-bottom: 4px; }
+
 /* ============ Callouts ============ */
 .callout {
   max-width: 900px;

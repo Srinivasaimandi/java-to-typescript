@@ -117,7 +117,9 @@
       <section id="${t.id}--${s.id}">
         <h2><a class="anchor" href="#/${t.id}/${s.id}" aria-label="Link to section">#</a>${s.title}</h2>
         ${s.body ? `<div class="prose">${s.body}</div>` : ''}
-        ${s.compare ? renderCompare(s.compare) : ''}
+        ${s.compare ? (s.solution
+          ? `<details class="solution"><summary>Show the solution</summary>${renderCompare(s.compare)}</details>`
+          : renderCompare(s.compare)) : ''}
         ${s.table ? renderTable(s.table) : ''}
         ${[].concat(s.callout || []).map(renderCallout).join('')}
       </section>`;
